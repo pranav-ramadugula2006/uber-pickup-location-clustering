@@ -1,0 +1,21 @@
+# Original monthly datasets
+data/uber-raw-data-*.csv
+
+# Large processed datasets
+data/uber_cleaned.csv
+data/uber_combined.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db

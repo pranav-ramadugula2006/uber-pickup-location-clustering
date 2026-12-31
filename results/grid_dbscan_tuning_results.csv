@@ -1,0 +1,6 @@
+Epsilon,Number of Clusters,Noise Records,Noise Percentage,Largest Cluster Percentage
+0.1,6721,43123,0.9724,0.96
+0.2,672,15451,0.3484,97.45
+0.3,397,7902,0.1782,97.74
+0.5,145,2460,0.0555,98.97
+0.7,47,1022,0.023,99.1

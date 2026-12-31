@@ -1,0 +1,7 @@
+Metric,K-Means,DBSCAN
+Dataset Size,20000.0,20000.0
+Number of Clusters,2.0,7.0
+Noise Points,0.0,304.0
+Evaluation Set,5000.0,5000.0
+Silhouette Score,0.6530924193071324,0.6119794197394118
+Execution Time (seconds),5.46,2.17
